@@ -3,7 +3,7 @@
 <div align="center">
 
 [![Modrinth Downloads](https://img.shields.io/modrinth/dt/notematic-vocoder?style=for-the-badge&logo=modrinth&color=24b47e)](https://modrinth.com/plugin/notematic-vocoder)
-[![Minecraft Version Support](https://img.shields.io/badge/Minecraft-1.20.6%20--%201.26.x-blue?style=for-the-badge&logo=minecraft)](https://www.minecraft.net/)
+[![Minecraft Version Support](https://img.shields.io/badge/Minecraft-1.20.6%20--%2026.1.x-blue?style=for-the-badge&logo=minecraft)](https://www.minecraft.net/)
 [![Server Software](https://img.shields.io/badge/Platform-Paper%20%7C%20Purpur%20%7C%20Spigot-gold?style=for-the-badge)](https://papermc.io)
 [![License](https://img.shields.io/badge/License-MIT-orange?style=for-the-badge)](#)
 
