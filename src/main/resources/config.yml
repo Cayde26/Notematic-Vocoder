@@ -1,0 +1,10 @@
+# NotematicVocoder Configuration
+
+# Whether non-admin players (players without the notematicvocoder.admin permission) are allowed to use /vocoder (or /speech)
+non-admin-use-enabled: true
+
+# The default voice variant used when generating speech ("male" or "female")
+default-voice: "female"
+
+# The default language pronunciation code used when downloading speech (e.g. "en", "es", "fr", "ja", "de")
+default-lang: "en"

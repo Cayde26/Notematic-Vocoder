@@ -1,0 +1,23 @@
+name: NotematicVocoder
+version: '${version}'
+
+main: me.cayde26.notematicVocoder.NotematicVocoder
+api-version: '26.1.2'
+load: POSTWORLD
+
+depend:
+  - NotematicPlayer
+
+commands:
+  vocoder:
+    description: Generate vocoded note-block speech from a text prompt.
+    usage: /vocoder <prompt>
+    aliases: [speech, vocode]
+
+permissions:
+  notematicvocoder.use:
+    description: Allows players to use the /vocoder command when public access is enabled.
+    default: true
+  notematicvocoder.admin:
+    description: Allows administrators to toggle public vocoder access and bypass restrictions.
+    default: op
